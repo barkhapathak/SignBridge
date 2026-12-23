@@ -1,0 +1,90 @@
+
+:root {
+  --text: #6b6375;
+  --text-h: #172554;
+  --bg: #f8f7ff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #7555c7;
+  --accent-bg: rgba(117, 85, 199, 0.1);
+  --accent-border: rgba(117, 85, 199, 0.5);
+
+  --sans: Arial, Helvetica, sans-serif;
+  --heading: Arial, Helvetica, sans-serif;
+  --mono: Consolas, monospace;
+
+  font-family: var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* Global Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  font-family: var(--sans);
+  overflow-x: hidden;
+}
+
+/* React Root - Full Screen Width */
+
+#root {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* Headings */
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 700;
+  color: var(--text-h);
+}
+
+p {
+  margin: 0;
+}
+
+/* Links */
+
+a {
+  text-decoration: none;
+}
+
+/* Responsive */
+
+@media (max-width: 1024px) {
+  :root {
+    font-size: 16px;
+  }
+}
+
