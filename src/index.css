@@ -46,7 +46,7 @@ body {
   overflow-x: hidden;
 }
 
-/* React Root - Full Screen Width */
+
 
 #root {
   width: 100%;
@@ -61,7 +61,7 @@ body {
   box-sizing: border-box;
 }
 
-/* Headings */
+
 
 h1,
 h2 {
@@ -74,7 +74,7 @@ p {
   margin: 0;
 }
 
-/* Links */
+
 
 a {
   text-decoration: none;
